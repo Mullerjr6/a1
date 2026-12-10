@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+*.log
+backend/test-*.sqlite
+backend/test-*.sqlite-shm
+backend/test-*.sqlite-wal
+
